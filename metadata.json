@@ -1,0 +1,8 @@
+{
+  "name": "Đền Hùng AI",
+  "description": "Hướng dẫn viên ảo tại Di tích lịch sử Đền Hùng, trò chuyện trực tiếp qua giọng nói.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
